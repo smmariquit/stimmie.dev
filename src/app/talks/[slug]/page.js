@@ -4,7 +4,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import PageShell from "@/components/neo/PageShell";
-import { getTalkBySlug, talks } from "@/data/talks";
+import { getTalkBySlug, talkHasExtras, talks } from "@/data/talks";
 
 export function generateStaticParams() {
   return talks.map((t) => ({ slug: t.slug }));
@@ -19,6 +19,7 @@ export async function generateMetadata({ params }) {
   return {
     title: talk.title,
     description: talk.description,
+    robots: talkHasExtras(talk) ? undefined : { index: false, follow: true },
     openGraph: {
       title: talk.title,
       description: talk.description,

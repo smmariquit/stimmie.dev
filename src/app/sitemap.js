@@ -1,8 +1,9 @@
 // src/app/sitemap.js
 
+import { blogPosts } from "@/data/blogs";
 import { projects } from "@/data/projects";
 import { getSitemapHosts } from "@/data/redirects";
-import { talks } from "@/data/talks";
+import { talkHasExtras, talks } from "@/data/talks";
 import { fetchCloudflareRedirectEntries } from "@/lib/cloudflare";
 
 const SITE_URL = "https://stimmie.dev";
@@ -16,14 +17,18 @@ const staticRoutes = [
   { path: "/projects", changeFrequency: "monthly", priority: 0.8 },
   { path: "/blog", changeFrequency: "monthly", priority: 0.7 },
   { path: "/opportunities", changeFrequency: "weekly", priority: 0.75 },
+  { path: "/career", changeFrequency: "monthly", priority: 0.7 },
+  { path: "/hire", changeFrequency: "monthly", priority: 0.6 },
   { path: "/resume-workshop", changeFrequency: "monthly", priority: 0.7 },
   { path: "/keys", changeFrequency: "yearly", priority: 0.4 },
-  { path: "/get14", changeFrequency: "yearly", priority: 0.4 },
-  { path: "/blog/books", changeFrequency: "yearly", priority: 0.5 },
+  { path: "/get14", changeFrequency: "yearly", priority: 0.5 },
+  { path: "/get14/cheatsheet", changeFrequency: "yearly", priority: 0.5 },
+  { path: "/get14/drills", changeFrequency: "yearly", priority: 0.4 },
+  { path: "/about", changeFrequency: "yearly", priority: 0.5 },
+  { path: "/contact", changeFrequency: "yearly", priority: 0.4 },
   { path: "/archive", changeFrequency: "yearly", priority: 0.3 },
-  { path: "/archive/v1", changeFrequency: "yearly", priority: 0.2 },
-  { path: "/archive/himitsu", changeFrequency: "yearly", priority: 0.2 },
-  { path: "/v2", changeFrequency: "yearly", priority: 0.2 },
+  { path: "/privacy", changeFrequency: "yearly", priority: 0.2 },
+  { path: "/terms", changeFrequency: "yearly", priority: 0.2 },
   { path: "/changelog", changeFrequency: "monthly", priority: 0.4 },
 ];
 
@@ -42,7 +47,17 @@ export default async function sitemap() {
     priority: r.priority,
   }));
 
-  const talkEntries = talks.map((t) => ({
+  const blogEntries = blogPosts.map((b) => {
+    const posted = new Date(b.date);
+    return {
+      url: `${SITE_URL}/blog/${b.slug}`,
+      lastModified: Number.isNaN(posted.getTime()) ? now : posted,
+      changeFrequency: "yearly",
+      priority: 0.6,
+    };
+  });
+
+  const talkEntries = talks.filter(talkHasExtras).map((t) => ({
     url: `${SITE_URL}/talks/${t.slug}`,
     lastModified: now,
     changeFrequency: "yearly",
@@ -72,6 +87,7 @@ export default async function sitemap() {
   // actually want for first-class routes.
   const merged = [
     ...staticEntries,
+    ...blogEntries,
     ...talkEntries,
     ...projectEntries,
     ...cfEntries,

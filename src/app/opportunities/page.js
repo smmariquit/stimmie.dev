@@ -4,7 +4,7 @@ import OpportunityKapeBanner from "@/components/neo/OpportunityKapeBanner";
 import PageShell from "@/components/neo/PageShell";
 import {
   formatBoardUpdated,
-  getOpportunities,
+  getOpenOpportunities,
   getOpportunitiesBoard,
   OPPORTUNITY_TYPE_ORDER,
   OPPORTUNITY_TYPES,
@@ -14,7 +14,7 @@ const OPPORTUNITIES_SHARE_TITLE = "~* opportunities *~";
 
 export function generateMetadata() {
   const board = getOpportunitiesBoard();
-  const items = getOpportunities();
+  const items = getOpenOpportunities();
   const updated = formatBoardUpdated(board.lastUpdated);
   const rows = OPPORTUNITY_TYPE_ORDER.map((type) => {
     const count = items.filter((item) => item.type === type).length;
@@ -56,7 +56,7 @@ export function generateMetadata() {
 
 export default function OpportunitiesPage() {
   const board = getOpportunitiesBoard();
-  const items = getOpportunities();
+  const items = getOpenOpportunities();
 
   return (
     <PageShell
@@ -74,6 +74,11 @@ export default function OpportunitiesPage() {
           </time>
           {" · "}
           {items.length} listings
+        </p>
+        <p className="m-0 mb-4 neo-muted">
+          Listings whose dates have all passed are left off when the site is
+          built, so everything below was still open or undated at the last
+          deploy.
         </p>
 
         <OpportunityDisclaimer />

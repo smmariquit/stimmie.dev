@@ -72,6 +72,20 @@ export function getOpportunities() {
   return opportunitiesBoard.items;
 }
 
+/**
+ * Listings with no dates, or with a date that hasn't passed yet. The page uses
+ * this so a static build doesn't publish a board of expired listings.
+ */
+export function getOpenOpportunities(nowMs = Date.now()) {
+  return opportunitiesBoard.items.filter((item) => {
+    const days = (item.dates ?? []).flatMap((d) => [d.date, d.endDate]).filter(Boolean);
+    return (
+      days.length === 0 ||
+      days.some((day) => new Date(`${day.slice(0, 10)}T23:59:59+08:00`).getTime() >= nowMs)
+    );
+  });
+}
+
 /** @deprecated Use getOpportunities — kept for scripts during transition. */
 export const opportunityIssues = [
   {

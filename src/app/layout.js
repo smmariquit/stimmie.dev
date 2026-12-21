@@ -1,6 +1,5 @@
 // src/app/layout.js
 
-import { Analytics } from "@vercel/analytics/react";
 import { body, display } from "./fonts";
 import "./globals.css";
 
@@ -43,6 +42,7 @@ export const metadata = {
     description:
       "Hi! I'm Stimmie, a software engineer with a lifelong passion for technology.",
   },
+  alternates: { canonical: "./" },
   robots: {
     index: true,
     follow: true,
@@ -67,7 +67,7 @@ export default function RootLayout({ children }) {
   return (
     <html lang="en">
       <head>
-        <link rel="alternate" type="application/rss+xml" title="stimmie.dev blog" href="https://www.stimmie.dev/rss.xml" />
+        <link rel="alternate" type="application/rss+xml" title="stimmie.dev blog" href="https://stimmie.dev/rss.xml" />
         <script
           async
           src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9785940474424207"
@@ -76,7 +76,6 @@ export default function RootLayout({ children }) {
       </head>
       <body className={`antialiased ${display.variable} ${body.variable}`}>
         {children}
-        <Analytics />
       </body>
     </html>
   );

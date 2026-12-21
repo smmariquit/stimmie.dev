@@ -14,6 +14,7 @@ import {
   DesktopHomeSidebar,
   MobileHomeSidebar,
 } from "@/components/neo/HomeSidebar";
+import FooterLinks from "@/components/neo/FooterLinks";
 import MobileSectionNav from "@/components/neo/MobileSectionNav";
 import ScrapbookPhoto from "@/components/neo/ScrapbookPhoto";
 import SectionHeading from "@/components/neo/SectionHeading";
@@ -536,6 +537,7 @@ export default function HomeClient({ mediaData, version }) {
             made with ♥ · <Link href="/changelog">v{version}</Link> ·{" "}
             <Link href="/archive">site history</Link>
           </p>
+          <FooterLinks />
           <p className="text-[#ff00aa]">thanks 4 visiting!!!</p>
         </footer>
       </div>

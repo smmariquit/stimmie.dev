@@ -285,6 +285,14 @@ export function getTalkBySlug(slug) {
   return talks.find((t) => t.slug === slug);
 }
 
+/**
+ * Talk pages that add something beyond the listing card (a replay or a reading
+ * version). The rest are marked noindex and left out of the sitemap.
+ */
+export function talkHasExtras(talk) {
+  return Boolean(talk.readLink || (talk.replayLink && talk.replayLink !== "#"));
+}
+
 /** Estimated total number of people reached across all talks and workshops. */
 export function getTotalAudience() {
   return talks.reduce((sum, talk) => sum + (talk.audienceSize || 0), 0);

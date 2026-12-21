@@ -10,6 +10,7 @@ export const metadata = {
   title: "Links Directory",
   description:
     "A directory of all pages and live Cloudflare redirects on stimmie.dev",
+  robots: { index: false, follow: true },
 };
 
 const staticRoutes = [
