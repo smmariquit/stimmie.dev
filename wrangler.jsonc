@@ -6,7 +6,24 @@
   "compatibility_date": "2026-11-01",
   "compatibility_flags": ["nodejs_compat"],
   "workers_dev": true,
-  // `next build` writes the static export to out/. Assets are matched first;
-  // the Worker only runs on a miss (API, short links, 404).
-  "assets": { "directory": "./out", "binding": "ASSETS" }
+  // `next build` writes the static export to out/. The Worker runs first for
+  // pages so it can send www to the apex. The excluded files stay asset-first,
+  // which keeps them off the Worker request count (and ads.txt on both hosts).
+  "assets": {
+    "directory": "./out",
+    "binding": "ASSETS",
+    "run_worker_first": [
+      "/*",
+      "!/_next/*",
+      "!/*.txt",
+      "!/*.jpg",
+      "!/*.jpeg",
+      "!/*.png",
+      "!/*.webp",
+      "!/*.gif",
+      "!/*.svg",
+      "!/*.woff2",
+      "!/*.pdf"
+    ]
+  }
 }

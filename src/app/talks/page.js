@@ -22,7 +22,7 @@ function formatDate(date) {
 export default function TalksPage() {
   const now = new Date();
   const sorted = [...talks].sort(
-    (a, b) => new Date(b.date).getTime() - new Date(a.date).getTime(),
+    (a, b) => new Date(b.date || 0) - new Date(a.date || 0),
   );
   const totalAudience = getTotalAudience();
 
@@ -71,13 +71,15 @@ export default function TalksPage() {
                         Upcoming
                       </span>
                     )}
-                    <time
-                      className="text-base neo-muted"
-                      dateTime={talk.date}
-                      style={{ fontFamily: "var(--neo-ui)" }}
-                    >
-                      {formatDate(talk.date)}
-                    </time>
+                    {talk.date && (
+                      <time
+                        className="text-base neo-muted"
+                        dateTime={talk.date}
+                        style={{ fontFamily: "var(--neo-ui)" }}
+                      >
+                        {formatDate(talk.date)}
+                      </time>
+                    )}
                   </p>
                   <h2 className="font-bold text-lg mt-1 group-hover:text-[var(--neo-hover-accent)]">
                     {talk.title}

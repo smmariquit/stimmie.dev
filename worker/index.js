@@ -1,8 +1,8 @@
 // worker/index.js
 //
-// Pages are a static export served straight from Workers static assets; this
-// script only runs when no asset matches (assets are checked first), so normal
-// page views execute no code. It replaces what used to need a server on Vercel:
+// Pages are a static export served from Workers static assets. This script runs
+// first for page requests (to send www to the apex) and on any asset miss; files
+// excluded in wrangler.jsonc skip it. It replaces what used to need a server on Vercel:
 //   * /api/dt          Daily Ten backend (was src/app/api/dt/route.js)
 //   * /api/workshop    resume-workshop form (was a server action)
 //   * <category>.stimmie.dev/<slug> and /r/<slug> short links (was middleware.js
@@ -44,6 +44,16 @@ export default {
     }
 
     const host = url.hostname.toLowerCase();
+    if (host === `www.${APEX_HOST}`) {
+      url.hostname = APEX_HOST;
+      return Response.redirect(url, 301);
+    }
+
+    // Pages now pass through here (run_worker_first, for the www redirect), so
+    // serve the asset before the short links, the same order as before.
+    const asset = await env.ASSETS.fetch(req.clone());
+    if (asset.status !== 404) return asset;
+
     const sub = host.endsWith(`.${APEX_HOST}`)
       ? host.slice(0, -(APEX_HOST.length + 1))
       : "";

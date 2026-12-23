@@ -2,3 +2,8 @@
 /alamilyon https://alamilyon.com/ 301
 /alamilyon/* https://alamilyon.com/:splat 301
 /blog/the-province-of-doing-nothing /blog 301
+/projects/barlo-bayani-alert-and-response /projects 301
+/projects/pharmadash /projects 301
+/projects/web-portfolio /projects 301
+/projects/typhoonomics /projects 301
+/projects/punnett-square-visualizer /projects 301

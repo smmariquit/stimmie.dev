@@ -1,9 +1,7 @@
 // src/app/sitemap.js
 
 import { blogPosts } from "@/data/blogs";
-import { projects } from "@/data/projects";
 import { getSitemapHosts } from "@/data/redirects";
-import { talkHasExtras, talks } from "@/data/talks";
 import { fetchCloudflareRedirectEntries } from "@/lib/cloudflare";
 
 const SITE_URL = "https://stimmie.dev";
@@ -29,7 +27,6 @@ const staticRoutes = [
   { path: "/archive", changeFrequency: "yearly", priority: 0.3 },
   { path: "/privacy", changeFrequency: "yearly", priority: 0.2 },
   { path: "/terms", changeFrequency: "yearly", priority: 0.2 },
-  { path: "/changelog", changeFrequency: "monthly", priority: 0.4 },
 ];
 
 // Regenerate the sitemap once an hour. Combined with the fetch-level
@@ -57,20 +54,6 @@ export default async function sitemap() {
     };
   });
 
-  const talkEntries = talks.filter(talkHasExtras).map((t) => ({
-    url: `${SITE_URL}/talks/${t.slug}`,
-    lastModified: now,
-    changeFrequency: "yearly",
-    priority: 0.6,
-  }));
-
-  const projectEntries = projects.map((p) => ({
-    url: `${SITE_URL}/projects/${p.slug}`,
-    lastModified: now,
-    changeFrequency: "yearly",
-    priority: 0.6,
-  }));
-
   // Pull every concrete URL configured as a Cloudflare Bulk Redirect
   // (apex /r/<slug> + each <category>.stimmie.dev/<slug> the migration
   // script provisioned). The host whitelist is derived from the same
@@ -88,8 +71,6 @@ export default async function sitemap() {
   const merged = [
     ...staticEntries,
     ...blogEntries,
-    ...talkEntries,
-    ...projectEntries,
     ...cfEntries,
   ];
   const seen = new Set();
