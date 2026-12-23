@@ -423,7 +423,7 @@ export default function HomeClient({ mediaData, version }) {
                       >
                         <img
                           src={music.collageUrl}
-                          alt={`${music.username}'s top albums on Last.fm over the ${music.period.toLowerCase()}`}
+                          alt={`${music.username}'s top albums on Last.fm (${music.period.toLowerCase()})`}
                           width={260}
                           height={260}
                           loading="lazy"

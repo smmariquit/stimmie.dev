@@ -9,3 +9,14 @@
   Content-Type: image/png
 /*/opengraph-image
   Content-Type: image/png
+
+# Next's route payloads (/blog.txt and friends) are copies of pages. Keep them
+# out of search; the real text files opt back out.
+/*.txt
+  X-Robots-Tag: noindex
+/ads.txt
+  ! X-Robots-Tag
+/robots.txt
+  ! X-Robots-Tag
+/llms.txt
+  ! X-Robots-Tag

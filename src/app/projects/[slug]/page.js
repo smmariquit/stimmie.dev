@@ -19,6 +19,8 @@ export async function generateMetadata({ params }) {
   return {
     title: project.title,
     description: project.description,
+    // Short pages: readable and followed, but left out of search and the sitemap.
+    robots: { index: false, follow: true },
     openGraph: {
       title: project.title,
       description: project.description,

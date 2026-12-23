@@ -4,7 +4,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import PageShell from "@/components/neo/PageShell";
-import { getTalkBySlug, talkHasExtras, talks } from "@/data/talks";
+import { getTalkBySlug, talks } from "@/data/talks";
 
 export function generateStaticParams() {
   return talks.map((t) => ({ slug: t.slug }));
@@ -19,7 +19,8 @@ export async function generateMetadata({ params }) {
   return {
     title: talk.title,
     description: talk.description,
-    robots: talkHasExtras(talk) ? undefined : { index: false, follow: true },
+    // Short pages: readable and followed, but left out of search and the sitemap.
+    robots: { index: false, follow: true },
     openGraph: {
       title: talk.title,
       description: talk.description,
@@ -69,13 +70,15 @@ export default async function TalkPage({ params }) {
           {isUpcoming && (
             <span className="neo-badge neo-badge-upcoming">Upcoming</span>
           )}
-          <time
-            className="text-base neo-muted"
-            dateTime={talk.date}
-            style={{ fontFamily: "var(--neo-ui)" }}
-          >
-            {formattedDate}
-          </time>
+          {talk.date && (
+            <time
+              className="text-base neo-muted"
+              dateTime={talk.date}
+              style={{ fontFamily: "var(--neo-ui)" }}
+            >
+              {formattedDate}
+            </time>
+          )}
         </p>
 
         <p className="text-base neo-muted mb-4">{talk.event}</p>
