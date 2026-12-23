@@ -31,15 +31,16 @@ const LASTFM_USERNAME = "mistakenpog";
  *
  * Last.fm itself has no native collage image and the top-artists API needs a
  * key, so we use tapmusic.net's collage generator: a dynamic 3x3 grid of the
- * user's top albums over the last 30 days. It's just an <img> src, so it stays
+ * user's top albums of all time (short periods return an error page instead of
+ * an image when there are no recent scrobbles). It's just an <img> src, so it stays
  * fresh on every load with no API key.
  */
 export function getLastfmMusic() {
   return {
     username: LASTFM_USERNAME,
-    period: "Past 30 days",
+    period: "All time",
     profileUrl: `https://www.last.fm/user/${LASTFM_USERNAME}`,
-    collageUrl: `https://www.tapmusic.net/collage.php?user=${LASTFM_USERNAME}&type=1month&size=3x3&caption=true`,
+    collageUrl: `https://www.tapmusic.net/collage.php?user=${LASTFM_USERNAME}&type=overall&size=3x3&caption=true`,
   };
 }
 
