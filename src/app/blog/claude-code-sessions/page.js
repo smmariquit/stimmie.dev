@@ -108,7 +108,8 @@ export default function ClaudeCodeSessionsPage() {
 
         <p>
           The last column says whether the agent checked the date against its
-          source. A script called <code>cal-sync</code> runs every 30 minutes
+          source. A script called <code>cal-sync</code>{" "}
+          runs every 30 minutes
           from 7 AM to 11 PM. It adds the confirmed dates. Everything it
           isn&apos;t sure about goes into one all-day event called &quot;Waiting
           on you&quot;, which also lists clashes in the next 7 days. An hour or

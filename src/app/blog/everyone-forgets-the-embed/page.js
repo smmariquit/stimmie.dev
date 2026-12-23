@@ -87,7 +87,8 @@ export default function EveryoneForgetsTheEmbedPage() {
           you&apos;re building. The embed doesn&apos;t live on your page. You
           write a few meta tags in the head of the page (<code>og:title</code>,{" "}
           <code>og:description</code>, <code>og:image</code>, and{" "}
-          <code>theme-color</code> if you want Discord to tint the bar). Then
+          <code>theme-color</code>{" "}
+          if you want Discord to tint the bar). Then
           you hand them to an app you don&apos;t own, and it draws your card
           however it likes. If you skip them, nothing breaks and nothing warns
           you. You only find out when someone else pastes your link.
