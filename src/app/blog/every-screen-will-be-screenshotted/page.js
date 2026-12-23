@@ -51,18 +51,18 @@ export default function EveryScreenPage() {
         <p className="text-base neo-muted font-mono">December 2026</p>
 
         <p>
-          When grades come out, UPLB students post their GWA. I work on{" "}
+          When grades come out, UPLB students love posting their GWA. I work on{" "}
           <a href="https://gradesim.uplb.tools">GradeSim</a>, a grade calculator
-          for UPLB. In November I took that screenshot myself. The ones here use
-          a sample student, not my grades.
+          for UPLB. I only realized in November that people would be
+          screenshotting our app for this. I took one myself to see how it
+          looked. It was kinda embarrassing :(
         </p>
 
         <p>
-          The GWA and the units passed were at the top. That&apos;s the part
-          you&apos;d want to show. Then came a switch between By sem and By year
-          and an &quot;Add or edit grades&quot; button. Under those was a box
-          for course substitutions and for backing up or clearing your data.
-          Your actual sems only started after all that.
+          Under the GWA there was a By sem and By year switch, an &quot;Add or
+          edit grades&quot; button and a box for backing up or clearing your
+          data. Your actual grades only started more than halfway down the
+          screen. (The grades here belong to a sample student, not me.)
         </p>
 
         <Figure
@@ -75,83 +75,80 @@ export default function EveryScreenPage() {
         />
 
         <p>
-          It wasn&apos;t a bug. The page worked fine for the student using it.
-          But a lot of people only ever see your app in someone else&apos;s
-          screenshot. I hadn&apos;t thought about them at all.
+          None of this was a bug. I just never thought about the people
+          who&apos;d only ever see GradeSim in someone else&apos;s story.
         </p>
 
-        <p>We moved the box under the sems.</p>
+        <p>
+          Moving that box below the sems was enough to fit two more sems on the
+          screen.
+        </p>
 
         <Figure
           src="/blog/every-screen-will-be-screenshotted/after-grades-phone.png"
           alt="The Grades tab on a phone after the change, with the sems closer to the GWA"
-          caption="After. The switch and the button are still there. Two more sems fit on the screen."
+          caption="After, in November. This tab has changed again since then."
           narrow
         />
 
         <p>
-          GradeSim already had a tab made for sharing, called Wrapped. It makes
-          a story card with your GWA on it. On a laptop, though, the card was
-          taller than the window. You couldn&apos;t screenshot the thing we
-          built for screenshots!
+          The funny part is that GradeSim already had a tab made for sharing.
+          It&apos;s called Wrapped, basically a story card with your GWA on it.
+          On a laptop the card was taller than the window. You couldn&apos;t
+          screenshot the one thing we built for screenshots LMAO
         </p>
 
         <Figure
           src="/blog/every-screen-will-be-screenshotted/before-wrapped-1280.png"
           alt="The Wrapped tab on a 1280 by 800 screen in November, with the card running past the bottom"
-          caption="Before. The bottom of the card is off the screen."
+          caption="Before, with the bottom of the card off the screen."
         />
 
         <p>
-          Now the card fits. The options sit beside it. The card has a new
-          design too, by Reann Vargas.
+          The card fits on the screen now, with the options beside it. Reann
+          Vargas also made a new design for the card!
         </p>
 
         <Figure
           src="/blog/every-screen-will-be-screenshotted/now-wrapped-1280.png"
           alt="The Wrapped tab in December, with the whole card on the left and its options on the right"
-          caption="After. The whole card is in the frame."
+          caption="After. You can also make the card straight from the Grades tab."
         />
 
         <p>
-          You choose how much of your GWA goes on the card. 1.8750 can be 1.8x
-          or 1.xx. You can also leave it out. Some people want to post that they
-          survived the sem without posting the number.
+          You don&apos;t have to show your whole GWA either. A 1.8750 can be
+          1.8x or 1.xx, and Wrapped lets you show nothing at all. That last one
+          is for people who just want to post that they survived the sem.
         </p>
 
         <p>
-          The planner had the same problem. A four-year plan is too wide for one
-          screenshot. It has a compact view now.
+          The planner had the same problem because nobody&apos;s whole plan fits on one screen. We made a compact view for it.
         </p>
 
         <Figure
           src="/blog/every-screen-will-be-screenshotted/now-plan-1280.png"
-          alt="The planner's compact view on a 1280 pixel wide screen, showing ten sems from first year to graduation"
-          caption="Ten sems, from first year to graduation, in one screen."
+          alt="The planner's compact view on a 1280 pixel wide screen, showing nine sems and a midyear from first year to graduation"
+          caption="Nine sems and a midyear, from first year to graduation."
         />
 
         <p>
-          The Grades tab changed again after that. You can make the card right
-          there without opening Wrapped.
+          There&apos;s one thing we still haven&apos;t fixed. On a phone, the
+          GradeSim name disappears once you scroll down. If you screenshot an
+          older sem, nobody will know what app it&apos;s from.
         </p>
 
         <p>
-          One thing still bugs me. On a phone, the GradeSim name scrolls away
-          with the header. If you screenshot an older sem, nothing in the
-          picture says where it came from.
+          I keep forgetting how my stuff looks outside the app. I even wrote
+          about it in{" "}
+          <Link href="/blog/everyone-forgets-the-embed">
+            my post about link embeds
+          </Link>
+          .
         </p>
 
         <p>
-          I wrote about{" "}
-          <Link href="/blog/everyone-forgets-the-embed">link embeds</Link> last
-          month. This is the same mistake. You design the page for the person
-          who has it open and forget about everyone who gets a picture of it.
-        </p>
-
-        <p>
-          So before you ship a screen, screenshot it and send it to a friend
-          with no explanation. If they ask what they&apos;re looking at, fix
-          that first.
+          Try sending a screenshot of your app to a friend with no explanation
+          and see if they get it!
         </p>
       </article>
     </PageShell>
