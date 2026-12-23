@@ -122,8 +122,7 @@ export default function EveryScreenPage() {
         </p>
 
         <p>
-          The planner had the same problem because nobody&apos;s four-year plan
-          fits on one screen. We made a compact view for it.
+          The planner had the same problem because nobody&apos;s whole plan fits on one screen. We made a compact view for it.
         </p>
 
         <Figure
