@@ -1,3 +1,4 @@
 /blog/on-rereading /blog/on-rewatching 301
 /alamilyon https://alamilyon.com/ 301
 /alamilyon/* https://alamilyon.com/:splat 301
+/blog/the-province-of-doing-nothing /blog 301

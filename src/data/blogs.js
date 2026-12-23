@@ -90,13 +90,6 @@ export const blogPosts = [
     coverImage: "/blog/default-cover.jpg",
   },
   {
-    slug: "the-province-of-doing-nothing",
-    title: "The Province of Doing Nothing",
-    date: "April 2025",
-    excerpt: "I grew up in the province, where doing nothing is an art form practiced by experts.",
-    coverImage: "/blog/default-cover.jpg",
-  },
-  {
     slug: "on-rewatching",
     title: "On Rewatching",
     date: "January 2025",
