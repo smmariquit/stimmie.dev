@@ -2404,8 +2404,8 @@ export const opportunityBoardItems = [
     {
       title: "DICT Startup Grant Fund",
       type: "program",
-      url: "https://www.startup.gov.ph/",
-      imageUrl: "https://www.startup.gov.ph/",
+      url: "https://startup.gov.ph/",
+      imageUrl: "https://startup.gov.ph/",
       org: "Department of Information and Communications Technology",
       location: "Philippines",
       blurb: "Equity-free grants from PHP 500k to PHP 1M for SEC or DTI-registered ICT startups; apply through Startup Philippines after registering your venture.",
