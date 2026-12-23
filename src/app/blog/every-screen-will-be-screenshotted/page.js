@@ -87,7 +87,7 @@ export default function EveryScreenPage() {
         <Figure
           src="/blog/every-screen-will-be-screenshotted/after-grades-phone.png"
           alt="The Grades tab on a phone after the change, with the sems closer to the GWA"
-          caption="After."
+          caption="After, in November. This tab has changed again since then."
           narrow
         />
 
@@ -105,8 +105,8 @@ export default function EveryScreenPage() {
         />
 
         <p>
-          It fits now, with all the options beside it. Reann Vargas also made a
-          new design for the card!
+          It fits now, with the options beside it. Reann Vargas also made a new
+          design for the card!
         </p>
 
         <Figure
@@ -139,16 +139,14 @@ export default function EveryScreenPage() {
         </p>
 
         <p>
-          This is basically my post about{" "}
-          <Link href="/blog/everyone-forgets-the-embed">link embeds</Link>{" "}
-          all over again. I keep designing for the person who has the page open and
-          forgetting about everyone who only gets a picture of it.
+          I already wrote about this mistake in my post about{" "}
+          <Link href="/blog/everyone-forgets-the-embed">link embeds</Link> . I
+          keep forgetting about the people who only get a picture of the page.
         </p>
 
         <p>
-          Before you ship a screen, screenshot it and send it to a friend with
-          no explanation. If they have to ask what they&apos;re looking at, fix
-          that first.
+          Try sending a screenshot of your app to a friend with no explanation
+          and see if they get it!
         </p>
       </article>
     </PageShell>
