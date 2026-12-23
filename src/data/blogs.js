@@ -2,6 +2,13 @@
 
 export const blogPosts = [
   {
+    slug: "every-screen-will-be-screenshotted",
+    title: "Every screen in your app will be screenshotted",
+    date: "December 23, 2026",
+    excerpt: "A lot of people only ever see your app in someone else's screenshot. I took one of GradeSim, and it wasn't good.",
+    coverImage: "/blog/every-screen-will-be-screenshotted/cover.png",
+  },
+  {
     slug: "what-uplb-students-ask-on-reddit",
     title: "What UPLB students ask on Reddit",
     date: "November 16, 2026",
