@@ -97,7 +97,7 @@ export default function OfflineAppPage() {
           We were also downloading the whole map app for people who never opened
           it. If you came from Google to read one 15 KB article on our wiki,
           we&apos;d download 87 files to your phone. That&apos;s 10.75 MB of
-          your load gone. Sorry!! Only the map app saves a copy now.
+          your load gone. Sorry!! Now your phone only saves a copy if you open the map app.
         </p>
 
         <p>
@@ -124,8 +124,7 @@ export default function OfflineAppPage() {
           saving anything on anyone&apos;s phone. I&apos;d also test it in the
           most annoying way possible. Open the app, deploy a new version, then
           open it again. Clear the browser&apos;s cache but keep the site&apos;s
-          data, then turn off the Wi-Fi and see if it still opens. You
-          won&apos;t catch most of these on a laptop that just loaded the newest
+          data, then turn off the Wi-Fi and see if it still opens. You won&apos;t catch most of these bugs on a laptop that just loaded the newest
           version.
         </p>
 
