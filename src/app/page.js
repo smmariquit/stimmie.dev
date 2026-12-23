@@ -1,5 +1,6 @@
 // src/app/page.js
 
+import AdSenseLoader from "@/components/AdSenseLoader";
 import { getSiteVersion } from "@/lib/changelog";
 import { getAllMediaData } from "@/lib/media";
 import HomeClient from "./HomeClient";
@@ -15,5 +16,10 @@ export default async function Home() {
   const mediaData = await getAllMediaData();
   const version = getSiteVersion();
 
-  return <HomeClient mediaData={mediaData} version={version} />;
+  return (
+    <>
+      <AdSenseLoader />
+      <HomeClient mediaData={mediaData} version={version} />
+    </>
+  );
 }

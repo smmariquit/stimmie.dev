@@ -67,7 +67,7 @@ const achievements = [
   {
     cat: "building",
     text: "Built Room TBA, a search engine for rooms, dorms, buildings, colleges, and divisions at UPLB",
-    link: "https://room-tba.stimmie.dev",
+    link: "https://room-tba.uplb.tools",
     linkLabel: "Try Room TBA →",
   },
   {
@@ -142,8 +142,6 @@ const achievements = [
   {
     cat: "academics",
     text: "Nominated for one of the best CMSC 173 projects this sem!",
-    link: "https://kimiroutes.stimmie.dev",
-    linkLabel: "Check out KimiRoutes →",
   },
   {
     cat: "academics",

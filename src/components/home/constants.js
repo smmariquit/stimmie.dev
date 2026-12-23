@@ -3,7 +3,7 @@ export const STIMMIEVERSE_CATEGORIES = [
     label: "Services",
     blurb: "Apps, tools, and services I make and offer",
     links: [
-      { name: "Room TBA", url: "https://room-tba.stimmie.dev" },
+      { name: "Room TBA", url: "https://room-tba.uplb.tools" },
       { name: "GradeSim", url: "https://gradesim.stimmie.dev" },
       { name: "The Crib", url: "https://crib.stimmie.dev" },
       { name: "Tutor", url: "https://tutor.stimmie.dev" },
@@ -13,7 +13,6 @@ export const STIMMIEVERSE_CATEGORIES = [
     label: "Portfolios",
     blurb: "Showcases of my work across different domains",
     links: [
-      { name: "Atlas", url: "https://atlas-of-my-skies.stimmie.dev" },
       { name: "Minecraft", url: "https://minecraft.stimmie.dev" },
       { name: "Web & Mobile", url: "https://web.stimmie.dev" },
       { name: "Data", url: "https://data.stimmie.dev" },
@@ -76,19 +75,9 @@ export const FRIENDS = [
     blurb: "Java dev who builds stuff for the love of it 😅",
   },
   {
-    name: "Ken Ramiscal",
-    url: "https://kendan.dev",
-    blurb: "web developer building SvelteKit apps & IoT projects",
-  },
-  {
     name: "Kalinaw Lukas Aom Bebis",
     url: "https://lukasbebis.com",
     blurb: "CS student & fullstack dev exploring SolidJS and systems",
-  },
-  {
-    name: "Keith Fajardo",
-    url: "https://keithfajardo.com",
-    blurb: "analytics engineer, dbt developer & trainer",
   },
   {
     name: "Arron Parejas",
@@ -129,11 +118,6 @@ export const FRIENDS = [
     name: "Adriel Magalona",
     url: "https://www.adrielmagalona.dev/",
     blurb: "fellow hackathoner",
-  },
-  {
-    name: "Cedrick Guevara",
-    url: "https://guevix.vercel.app",
-    blurb: "fellow software engineer",
   },
   {
     name: "Anne Reyes",

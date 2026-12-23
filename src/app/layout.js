@@ -43,6 +43,7 @@ export const metadata = {
       "Hi! I'm Stimmie, a software engineer with a lifelong passion for technology.",
   },
   alternates: { canonical: "./" },
+  other: { "google-adsense-account": "ca-pub-9785940474424207" },
   robots: {
     index: true,
     follow: true,
@@ -67,11 +68,11 @@ export default function RootLayout({ children }) {
   return (
     <html lang="en">
       <head>
-        <link rel="alternate" type="application/rss+xml" title="stimmie.dev blog" href="https://stimmie.dev/rss.xml" />
-        <script
-          async
-          src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9785940474424207"
-          crossOrigin="anonymous"
+        <link
+          rel="alternate"
+          type="application/rss+xml"
+          title="stimmie.dev blog"
+          href="https://stimmie.dev/rss.xml"
         />
       </head>
       <body className={`antialiased ${display.variable} ${body.variable}`}>

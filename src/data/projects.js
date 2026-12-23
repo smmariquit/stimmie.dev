@@ -32,7 +32,6 @@ export const projects = [
       "Instead of dumping images into an album, Atlas organizes them as a story: places, moods, and sequences that connect how I see the world above the horizon. It's part portfolio, part journal, and a reminder that not every project has to ship code.",
     ],
     tags: ["Photography", "Storytelling"],
-    link: "https://atlas-of-my-skies.stimmie.dev",
   },
   {
     slug: "room-tba",
@@ -46,7 +45,7 @@ export const projects = [
       "The site combines a searchable directory of rooms, dorms, buildings, colleges, and divisions with a 3D campus viewer built on Astro. You can look up where you need to be and orient yourself in space before you end up late to class because you took the wrong footpath.",
     ],
     tags: ["3D", "Astro", "Campus"],
-    link: "https://room-tba.stimmie.dev",
+    link: "https://room-tba.uplb.tools",
   },
   {
     slug: "elbi-gradesim",
@@ -103,6 +102,51 @@ export const projects = [
     ],
     tags: ["Photography", "Static Site", "Vanilla JS"],
     link: "https://pics.stimmie.dev",
+  },
+  {
+    slug: "ph-tools",
+    title: "PH Tools",
+    src: "/projects/ph-tools.png",
+    date: "2026",
+    description:
+      "Free calculators for Filipinos. You get your take-home pay, 13th month or 8% flat tax with the rule behind the number.",
+    body: [
+      "PH Tools started selfishly. I wanted to know my own take-home pay after SSS, PhilHealth, Pag-IBIG and withholding tax, and every calculator I found was outdated, buried under pop-ups, or secretive about where its numbers came from. I read the circulars and built one for myself.",
+      "Then friends asked for a 13th month calculator. A freelancer asked about the 8% flat tax. Someone needed BIR zonal values for a property sale. It's 63 tools now, and I still maintain it solo.",
+      "Every tool has a write-up under it that explains the rule it follows. The formulas and their tests are open on GitHub. If a number looks wrong, read the code. Nothing you type leaves your browser.",
+    ],
+    tags: ["Next.js", "Calculators", "Open Source"],
+    link: "https://www.phtools.me",
+  },
+  {
+    slug: "eduvisuals-ph",
+    title: "EduVisuals PH",
+    src: "/projects/eduvisuals-ph.png",
+    date: "2026",
+    description:
+      "Free interactive science and math tools for Philippine classrooms, built to pair with the DepEd MATATAG curriculum.",
+    body: [
+      "I run Python and machine learning workshops for students around the country, and I kept hitting the same wall. A kid can recite that the area of a circle is πr² and still go quiet when I ask what happens if you double the radius.",
+      "EduVisuals PH is my attempt to fix that. Each tool lets you poke at one idea until it makes sense. You slice buko pies to add fractions, or use tumbang preso to see projectile motion. A written deep-dive sits under every tool for when you want the math.",
+      "It's mostly Grades 7 to 10 science and math, and it's open source.",
+    ],
+    tags: ["Education", "React", "Three.js"],
+    link: "https://eduvisualsph.tech",
+  },
+  {
+    slug: "alamilyon",
+    title: "Alamilyon",
+    src: "/projects/alamilyon.png",
+    date: "2026",
+    description:
+      "A free daily trivia game for Filipinos. Everyone gets the same 7 questions, and the rarest answer scores the most.",
+    body: [
+      "Alamilyon gives everyone the same 7 questions a day. A new set comes out at midnight Philippine time. You get 25 seconds per question, and the fewer people who gave your answer, the more it's worth.",
+      "A rare answer scores 100 points and the most common one scores 5. Every point takes you 10 meters deeper, which is where the tagline sisid sa kahirapan comes from.",
+      "It's inspired by krillion.io, and I made it for Filipinos. There's an endless mode with 3 lives and a party mode for friends. You don't need an account.",
+    ],
+    tags: ["Game", "Trivia", "Pixel Art"],
+    link: "https://alamilyon.com",
   },
 ];
 

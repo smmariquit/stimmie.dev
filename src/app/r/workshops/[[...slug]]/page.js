@@ -8,6 +8,8 @@ export function generateStaticParams() {
   return [{ slug: [] }, ...Object.keys(workshops).map((k) => ({ slug: [k] }))];
 }
 
+export const metadata = { robots: { index: false, follow: true } };
+
 export default function Page() {
   return <WorkshopRedirect />;
 }
