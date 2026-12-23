@@ -53,9 +53,9 @@ export default function EveryScreenPage() {
         <p>
           When grades come out, UPLB students love posting their GWA. I work on{" "}
           <a href="https://gradesim.uplb.tools">GradeSim</a>, a grade calculator
-          for UPLB. It took me until November to realize that people would be
-          screenshotting our app for this, so I took the screenshot myself to
-          see how it looked. It was kinda embarrassing :(
+          for UPLB. I only realized in November that people would be
+          screenshotting our app for this. I took one myself to see how it
+          looked. It was kinda embarrassing :(
         </p>
 
         <p>
@@ -105,8 +105,8 @@ export default function EveryScreenPage() {
         />
 
         <p>
-          The card fits on the screen now, with the options beside it. Reann Vargas also made a new
-          design for the card!
+          The card fits on the screen now, with the options beside it. Reann
+          Vargas also made a new design for the card!
         </p>
 
         <Figure
@@ -116,8 +116,9 @@ export default function EveryScreenPage() {
         />
 
         <p>
-          You don&apos;t have to show your whole GWA either. A 1.8750 can be 1.8x or 1.xx, and Wrapped lets you show nothing at all. That last one is for people who just want to
-          post that they survived the sem.
+          You don&apos;t have to show your whole GWA either. A 1.8750 can be
+          1.8x or 1.xx, and Wrapped lets you show nothing at all. That last one
+          is for people who just want to post that they survived the sem.
         </p>
 
         <p>
@@ -127,8 +128,8 @@ export default function EveryScreenPage() {
 
         <Figure
           src="/blog/every-screen-will-be-screenshotted/now-plan-1280.png"
-          alt="The planner's compact view on a 1280 pixel wide screen, showing ten sems from first year to graduation"
-          caption="Ten sems, from first year to graduation."
+          alt="The planner's compact view on a 1280 pixel wide screen, showing nine sems and a midyear from first year to graduation"
+          caption="Nine sems and a midyear, from first year to graduation."
         />
 
         <p>
@@ -138,7 +139,8 @@ export default function EveryScreenPage() {
         </p>
 
         <p>
-          I keep making this mistake. I even wrote about it in{" "}
+          I keep forgetting how my stuff looks outside the app. I even wrote
+          about it in{" "}
           <Link href="/blog/everyone-forgets-the-embed">
             my post about link embeds
           </Link>
