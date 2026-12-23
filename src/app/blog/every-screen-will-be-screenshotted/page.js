@@ -105,7 +105,7 @@ export default function EveryScreenPage() {
         />
 
         <p>
-          It fits now, with the options beside it. Reann Vargas also made a new
+          The card fits on the screen now, with the options beside it. Reann Vargas also made a new
           design for the card!
         </p>
 
@@ -116,8 +116,7 @@ export default function EveryScreenPage() {
         />
 
         <p>
-          You also get to pick how much of your GWA shows. A 1.8750 can be 1.8x,
-          1.xx or nothing at all. That last one is for people who just want to
+          You don&apos;t have to show your whole GWA either. A 1.8750 can be 1.8x or 1.xx, and Wrapped lets you show nothing at all. That last one is for people who just want to
           post that they survived the sem.
         </p>
 
@@ -139,9 +138,11 @@ export default function EveryScreenPage() {
         </p>
 
         <p>
-          I already wrote about this mistake in my post about{" "}
-          <Link href="/blog/everyone-forgets-the-embed">link embeds</Link>. I
-          keep forgetting about the people who only get a picture of the page.
+          I keep making this mistake. I even wrote about it in{" "}
+          <Link href="/blog/everyone-forgets-the-embed">
+            my post about link embeds
+          </Link>
+          .
         </p>
 
         <p>
