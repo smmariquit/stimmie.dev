@@ -30,14 +30,16 @@ export default function AboutPage() {
           <Link href="/projects/room-tba">Room TBA</Link> and{" "}
           <Link href="/projects/elbi-gradesim">Elbi GradeSim</Link>. I tutor math,
           computer science and programming. I&apos;ve also given{" "}
-          <Link href="/talks">talks and workshops</Link> on data science and tech
+          <Link href="/talks">talks and workshops</Link>{" "}
+          on data science and tech
           careers, I founded UX Elbi, co-founded Pizza &amp; Friends and
           volunteer with Data Engineering Pilipinas.
         </p>
         <p>
           This site holds my <Link href="/career">career history</Link>,{" "}
           <Link href="/projects">projects</Link> and <Link href="/blog">blog</Link>.
-          The <Link href="/opportunities">opportunities</Link> page is a personal
+          The <Link href="/opportunities">opportunities</Link>{" "}
+          page is a personal
           roundup of hackathons, internships and programs for students in the
           Philippines. It isn&apos;t an official listing, and each entry links to the
           organizer&apos;s own page.
