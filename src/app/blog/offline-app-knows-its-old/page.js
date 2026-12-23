@@ -71,7 +71,7 @@ export default function OfflineAppPage() {
         </p>
 
         <Figure
-          src="/blog/offline-app-knows-its-old/error-card-phone.png"
+          src="/blog/offline-app-knows-its-old/error-card-phone.webp"
           alt="The Room TBA error card on a phone, with a Reload button and a Clear saved copy and reload button"
           caption="The error card, as it looks now."
           narrow
