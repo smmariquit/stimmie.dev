@@ -58,10 +58,7 @@ export default function OfflineAppPage() {
           copy of itself on your phone the first time you open it.
         </p>
 
-        <p>
-          Saving the copy was the easy part. We&apos;ve been fixing it since
-          July :(
-        </p>
+        <p>We&apos;ve been fixing that since July :(</p>
 
         <p>
           The first report was that the site was just blank white. Phones were
@@ -128,8 +125,8 @@ export default function OfflineAppPage() {
         </p>
 
         <p>
-          I still want offline mode. I just didn&apos;t expect most of the work
-          to be for phones that are already back online.
+          I still want offline mode, even if most of the work has been for
+          phones that are already back online :(
         </p>
       </article>
     </PageShell>
