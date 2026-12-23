@@ -51,7 +51,8 @@ export default function OfflineAppPage() {
         <p className="text-base neo-muted font-mono">December 2026</p>
 
         <p>
-          <a href="https://room-tba.uplb.tools">Room TBA</a> helps UPLB students
+          <a href="https://room-tba.uplb.tools">Room TBA</a>{" "}
+          helps UPLB students
           find their classrooms. The worst time for it to need internet is when
           you&apos;re already lost with no signal. That&apos;s why it saves a
           copy of itself on your phone the first time you open it.
@@ -102,7 +103,8 @@ export default function OfflineAppPage() {
         <p>
           My favorite one is from October, when we tested the live site offline.
           The app had been saving 36 files and never used a single one of them.
-          Our host adds a <code>?dpl=</code> tag to the address of every file.
+          Our host adds a <code>?dpl=</code>{" "}
+          tag to the address of every file.
           The saved files didn&apos;t have that tag, so they never matched. We
           hadn&apos;t noticed because Chrome was keeping its own copy, which
           made it look like our offline mode was working. We told the app to
