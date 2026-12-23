@@ -418,7 +418,8 @@ export default function CareerPage() {
 
       <p className="mt-8">
         I also get invited to give{" "}
-        <Link href="/talks">talks and workshops</Link> every now and then.
+        <Link href="/talks">talks and workshops</Link>{" "}
+        every now and then.
         Right now I&apos;m especially interested in advanced web development,
         data science, and game development. I also love building stupid projects
         purely for the fun and the memes.

@@ -162,7 +162,8 @@ export default function LeakedKeyPage() {
         <h2>What I&apos;d tell myself in May 2025</h2>
 
         <p>
-          Put keys in a <code>.env</code> file and put <code>.env</code> in <code>.gitignore</code> before the first
+          Put keys in a <code>.env</code> file and put <code>.env</code> in <code>.gitignore</code>{" "}
+          before the first
           commit, not after. If a key ever reaches GitHub, deleting the file isn&apos;t enough, because it stays in
           the history. Revoke it and make a new one.
         </p>

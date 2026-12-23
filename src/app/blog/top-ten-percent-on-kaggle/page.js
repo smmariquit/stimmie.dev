@@ -84,7 +84,8 @@ export default function KagglePage() {
         <p>
           You get two files. <code>train.csv</code> has 691,369 rows, each one a person, with twelve columns about
           them (hours of screen time, hours on social media, hours gaming, hours of sleep, notifications per day,
-          age, and so on) plus one final column called <code>addicted_label</code> that&apos;s 1 or 0. That last column
+          age, and so on) plus one final column called <code>addicted_label</code>{" "}
+          that&apos;s 1 or 0. That last column
           is the answer.
         </p>
 
@@ -230,7 +231,8 @@ export default function KagglePage() {
 
         <p>
           The subtler version bit other people. Target encoding is a common trick where you replace a category with
-          the average answer for that category. Do that <em>before</em> you split into folds and each fold's
+          the average answer for that category. Do that <em>before</em>{" "}
+          you split into folds and each fold's
           training data now contains a summary of its own validation answers. Several popular public notebooks did
           exactly this. Their validation scores were beautiful and their leaderboard scores weren&apos;t. Until then I
           had thought of leakage as a mistake careless people make. It&apos;s also a mistake careful people make when

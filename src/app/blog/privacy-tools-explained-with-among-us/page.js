@@ -82,7 +82,8 @@ export default function PrivacyAmongUsPage() {
           from a company the news site contracted, and the Like button from Facebook. The{" "}
           <a href="https://www.eff.org/">Electronic Frontier Foundation</a>, the nonprofit that makes Privacy Badger,
           opens its own explanation of the tool with this same picture. To check it wasn&apos;t an exaggeration I loaded
-          the <a href="https://www.inquirer.net/">Inquirer</a> front page once and logged every request. Four hosts
+          the <a href="https://www.inquirer.net/">Inquirer</a>{" "}
+          front page once and logged every request. Four hosts
           were the Inquirer&apos;s own. Twenty-four were other companies, and they got fifty-four requests between
           them.
         </p>
@@ -159,7 +160,8 @@ export default function PrivacyAmongUsPage() {
         <p>
           If you can list everything, why is this not solved? Because the other side reads the list too, and the list
           is only ever a description of what the ads looked like last week. I pulled the{" "}
-          <a href="https://github.com/easylist/easylist">EasyList commit history</a> while writing this. In the first
+          <a href="https://github.com/easylist/easylist">EasyList commit history</a>{" "}
+          while writing this. In the first
           week of September 2026 the repository got between 138 and 187 commits a day. On the 8th, by mid-afternoon
           UTC, Fanboy alone had pushed over ninety commits titled &quot;M: Update&quot;, roughly one every eight
           minutes since early morning.
@@ -211,8 +213,10 @@ export default function PrivacyAmongUsPage() {
         <h2>Privacy Badger</h2>
 
         <p>
-          <a href="https://privacybadger.org/">Privacy Badger</a> is made by the EFF and it deliberately doesn&apos;t use
-          a list. Their <a href="https://privacybadger.org/#faq">FAQ</a> says: &quot;we define what tracking looks
+          <a href="https://privacybadger.org/">Privacy Badger</a>{" "}
+          is made by the EFF and it deliberately doesn&apos;t use
+          a list. Their <a href="https://privacybadger.org/#faq">FAQ</a>{" "}
+          says: &quot;we define what tracking looks
           like, and then Privacy Badger blocks or restricts domains that it observes tracking in the wild.&quot;
           Whether something counts as a tracker depends on how the domain behaves, not on a maintainer&apos;s
           judgment.
@@ -311,7 +315,8 @@ export default function PrivacyAmongUsPage() {
         </p>
 
         <p>
-          If the name <a href="https://decentraleyes.org/">Decentraleyes</a> rings a bell, it&apos;s the same idea.
+          If the name <a href="https://decentraleyes.org/">Decentraleyes</a>{" "}
+          rings a bell, it&apos;s the same idea.
           LocalCDN started in 2020 as a fork of Decentraleyes with a longer list of libraries and CDNs, and it&apos;s the
           one that still gets regular updates. Run one or the other, never both, or they will fight over the same
           requests.
