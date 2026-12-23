@@ -4,7 +4,7 @@ export const blogPosts = [
   {
     slug: "offline-app-knows-its-old",
     title: "An offline app has to know when it's old",
-    date: "December 23, 2026",
+    date: "December 24, 2026",
     excerpt: "We made Room TBA work with no signal. Then we spent July to December on phones that were back online.",
     coverImage: "/blog/offline-app-knows-its-old/cover.png",
   },
