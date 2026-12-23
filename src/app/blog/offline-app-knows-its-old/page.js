@@ -58,7 +58,7 @@ export default function OfflineAppPage() {
           copy of itself on your phone the first time you open it.
         </p>
 
-        <p>We&apos;ve been fixing that since July :(</p>
+        <p>We&apos;ve been fixing that saved copy since July :(</p>
 
         <p>
           The first report was that the site was just blank white. Phones were
@@ -80,14 +80,13 @@ export default function OfflineAppPage() {
         <p>
           Then in September, people with a saved copy started getting that error
           card every time we deployed. The new version was taking over while the
-          old page was still loading. Now it asks you first.
+          old page was still loading. So we made it ask you before switching.
         </p>
 
         <p>
           The card came back the very next night, this time for people with good
           internet. Room TBA runs a small database inside your browser. Its
-          files were bigger than the 3 MB limit we&apos;d set for saving, so our
-          offline copy didn&apos;t have a database in it LMAO
+          files were bigger than the 3 MB limit we&apos;d set for saving. Our offline copy didn&apos;t have a database in it. Every time we deployed, phones went looking for the old database files and they were already gone LMAO
         </p>
 
         <p>
@@ -108,8 +107,7 @@ export default function OfflineAppPage() {
         </p>
 
         <p>
-          By December we had a &quot;new version&quot; message that nobody was
-          seeing. It was attached to a status bar we&apos;d already taken out in
+          In December, we found out that nobody was even seeing our &quot;new version&quot; message. It was attached to a status bar we&apos;d already taken out in
           a redesign. The version check we added after that was broken too. It
           kept answering with placeholder text instead of a version number.
         </p>
@@ -125,8 +123,7 @@ export default function OfflineAppPage() {
         </p>
 
         <p>
-          I still want offline mode, even if most of the work has been for
-          phones that are already back online :(
+          I still want offline mode. Most of the work has just been getting phones to update :(
         </p>
       </article>
     </PageShell>
