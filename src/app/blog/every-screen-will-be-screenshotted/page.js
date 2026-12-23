@@ -140,7 +140,7 @@ export default function EveryScreenPage() {
 
         <p>
           I already wrote about this mistake in my post about{" "}
-          <Link href="/blog/everyone-forgets-the-embed">link embeds</Link> . I
+          <Link href="/blog/everyone-forgets-the-embed">link embeds</Link>. I
           keep forgetting about the people who only get a picture of the page.
         </p>
 
