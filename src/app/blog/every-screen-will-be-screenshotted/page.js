@@ -53,16 +53,16 @@ export default function EveryScreenPage() {
         <p>
           When grades come out, UPLB students post their GWA. I work on{" "}
           <a href="https://gradesim.uplb.tools">GradeSim</a>, a grade calculator
-          for UPLB, and in November I took that screenshot myself. The ones here
-          use a sample student, not my grades.
+          for UPLB. In November I took that screenshot myself. The ones here use
+          a sample student, not my grades.
         </p>
 
         <p>
-          The GWA and the units passed were at the top, which is what you&apos;d
-          want to show. Then came a switch between By sem and By year, an
-          &quot;Add or edit grades&quot; button, and a box for course
-          substitutions and for backing up or clearing your data. Your actual
-          sems only started after all that.
+          The GWA and the units passed were at the top. That&apos;s the part
+          you&apos;d want to show. Then came a switch between By sem and By year
+          and an &quot;Add or edit grades&quot; button. Under those was a box
+          for course substitutions and for backing up or clearing your data.
+          Your actual sems only started after all that.
         </p>
 
         <Figure
@@ -77,7 +77,7 @@ export default function EveryScreenPage() {
         <p>
           It wasn&apos;t a bug. The page worked fine for the student using it.
           But a lot of people only ever see your app in someone else&apos;s
-          screenshot, and I hadn&apos;t thought about them at all.
+          screenshot. I hadn&apos;t thought about them at all.
         </p>
 
         <p>We moved the box under the sems.</p>
@@ -85,15 +85,15 @@ export default function EveryScreenPage() {
         <Figure
           src="/blog/every-screen-will-be-screenshotted/after-grades-phone.png"
           alt="The Grades tab on a phone after the change, with the sems closer to the GWA"
-          caption="After. The switch and the button are still there, but two more sems fit on the screen."
+          caption="After. The switch and the button are still there. Two more sems fit on the screen."
           narrow
         />
 
         <p>
-          GradeSim already had a tab made for sharing. It&apos;s called Wrapped,
-          and it makes a story card with your GWA on it. On a laptop, though,
-          the card was taller than the window. You couldn&apos;t screenshot the
-          thing we built for screenshots!
+          GradeSim already had a tab made for sharing, called Wrapped. It makes
+          a story card with your GWA on it. On a laptop, though, the card was
+          taller than the window. You couldn&apos;t screenshot the thing we
+          built for screenshots!
         </p>
 
         <Figure
@@ -103,7 +103,7 @@ export default function EveryScreenPage() {
         />
 
         <p>
-          Now the card fits, and the options sit beside it. The card has a new
+          Now the card fits. The options sit beside it. The card has a new
           design too, by Reann Vargas.
         </p>
 
@@ -114,14 +114,14 @@ export default function EveryScreenPage() {
         />
 
         <p>
-          You can also choose how much of your GWA goes on the card. 1.8750 can
-          be 1.8x or 1.xx, or you can leave it out. Some people want to post
-          that they survived the sem without posting the number.
+          You choose how much of your GWA goes on the card. 1.8750 can be 1.8x
+          or 1.xx. You can also leave it out. Some people want to post that they
+          survived the sem without posting the number.
         </p>
 
         <p>
-          The planner had the same problem. A four-year plan is wide, and a
-          screenshot can&apos;t scroll sideways. It has a compact view now.
+          The planner had the same problem. A four-year plan is too wide for one
+          screenshot. It has a compact view now.
         </p>
 
         <Figure
@@ -144,9 +144,8 @@ export default function EveryScreenPage() {
         <p>
           I wrote about{" "}
           <Link href="/blog/everyone-forgets-the-embed">link embeds</Link> last
-          month, and this is the same mistake. You design the page for the
-          person who has it open and forget about everyone who gets a picture of
-          it.
+          month. This is the same mistake. You design the page for the person
+          who has it open and forget about everyone who gets a picture of it.
         </p>
 
         <p>
