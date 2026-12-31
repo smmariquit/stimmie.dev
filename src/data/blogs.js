@@ -2,6 +2,13 @@
 
 export const blogPosts = [
   {
+    slug: "6767-commits",
+    title: "Your GitHub graph can spell 676767",
+    date: "December 31, 2026",
+    excerpt: "I already had 16,910 contributions this year. I need 50,766 fake ones to fix that.",
+    coverImage: "/blog/6767-commits/cover.png",
+  },
+  {
     slug: "offline-app-knows-its-old",
     title: "An offline app has to know when it's old",
     date: "December 24, 2026",
